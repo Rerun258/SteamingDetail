@@ -1,0 +1,93 @@
+/* ============================
+   PAGE WRAPPER
+   ============================ */
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4rem; /* More breathing room between cars */
+  padding: 4rem 2rem;
+  background-color: #121212;
+  color: #ffffff;
+}
+/* ============================
+   p
+   ============================ */
+  .project p {
+    text-align: center;
+  }
+
+/* ============================
+   PROJECT SECTION (The Car Title & Info)
+   ============================ */
+.project {
+  max-width: 1000px;
+  width: 100%;
+  border-bottom: 1px solid #333; /* Separates each car project */
+  padding-bottom: 3rem;
+}
+
+.project h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.project p {
+  margin: 1rem 0;
+  line-height: 1.6;
+  color: #bbbbbb; /* Light grey for descriptions */
+  font-size: 1.1rem;
+}
+
+/* ============================
+   IMAGE ROWS (Before & After Pairs)
+   ============================ */
+.projectRow {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 2rem 0;
+}
+
+/* ============================
+   IMAGES (The Transformation)
+   ============================ */
+.projectImg {
+  width: 100%;
+  max-width: 450px; /* Larger to show off the detail work */
+  height: 350px;    /* Uniform height for a cleaner grid */
+  object-fit: cover; /* Prevents awkward stretching/white bars */
+  border-radius: 12px;
+  border: 2px solid #2a2a2a;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.projectImg:hover {
+  transform: scale(1.02);
+  border-color: #e63946; /* Red glow to match your branding */
+}
+
+/* Optional: "Before" and "After" Labels */
+.projectImg::after {
+  content: "View Transformation";
+  display: block;
+  color: #888;
+  font-size: 0.8rem;
+  margin-top: 5px;
+}
+
+/* ============================
+   Sliders (The Transformation)
+   ============================ */
+
+.sliderCenterWrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 2rem 0;
+}

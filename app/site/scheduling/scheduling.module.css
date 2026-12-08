@@ -1,0 +1,189 @@
+.page {
+  padding: 4rem 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+  color: #f8fafc;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.eyebrow {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #e63946;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.75rem;
+  font-weight: 900;
+  letter-spacing: -1px;
+  margin-bottom: 0.5rem;
+  color: #e63946;
+}
+
+.titleAccent {
+  color: #e63946;
+}
+
+.subtitle {
+  text-align: center;
+  color: #94a3b8;
+  margin-bottom: 3rem;
+  font-size: 1.1rem;
+}
+
+/* THE CARD: Glassmorphism effect */
+.card {
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(12px);
+  padding: 3rem;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.section {
+  margin-bottom: 3rem;
+}
+
+.section h3 {
+  font-size: 0.85rem;
+  color: #e63946;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section h3::after {
+  content: "";
+  height: 1px;
+  flex-grow: 1;
+  background: linear-gradient(to right, rgba(230, 57, 70, 0.5), transparent);
+}
+
+/* INPUTS: Sleek Dark Mode */
+.inputGroup {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* Mobile responsive inputs */
+@media (max-width: 600px) {
+  .inputGroup { grid-template-columns: 1fr; }
+}
+
+.form input, 
+.form select, 
+.form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: #fff;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.form input:focus, 
+.form select:focus, 
+.form textarea:focus {
+  border-color: #e63946;
+  background: rgba(15, 23, 42, 0.9);
+  box-shadow: 0 0 0 4px rgba(230, 57, 70, 0.15);
+}
+
+/* ADD-ONS: Interactive Buttons */
+.addonGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.addonGrid label {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.addonGrid label:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Style when the hidden checkbox is checked */
+.addonGrid label:has(input:checked) {
+  background: rgba(230, 57, 70, 0.1);
+  border-color: #e63946;
+}
+
+.addonGrid input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin-right: 12px;
+  accent-color: #e63946;
+}
+
+/* DATE & TIME */
+.dateTimeGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.availabilityNote {
+  font-size: 0.85rem;
+  color: #fb7185;
+  background: rgba(230, 57, 70, 0.1);
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+/* THE BUTTON: Pro-Grade */
+.submit {
+  width: 100%;
+  padding: 1.2rem;
+  background: #e63946;
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 20px -5px rgba(230, 57, 70, 0.4);
+  margin-top: 1rem;
+}
+
+.submit:hover {
+  background: #ff4d5a;
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px -5px rgba(230, 57, 70, 0.6);
+}
+
+.submit:disabled {
+  background: #475569;
+  cursor: not-allowed;
+  transform: none;
+}

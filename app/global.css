@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  /* This ensures the page always has a smooth scroll when clicking links */
+  scroll-behavior: smooth;
+}
+
+body {
+  /* min-height ensures the background covers the whole page even if content is short */
+  min-height: 100vh; 
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #121212; /* Deep Charcoal */
+  color: #f8f9fa; /* Light Grey/White text for high readability */
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* Adding a hover effect for your links/buttons */
+a:hover {
+  color: #e63946; /* That metallic red from the steamer handle */
+}

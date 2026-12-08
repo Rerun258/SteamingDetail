@@ -1,0 +1,81 @@
+.container {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  height: 350px;
+  border-radius: 12px;
+  overflow: hidden;
+  user-select: none;
+  border: 2px solid #2a2a2a;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+  justify-content: center;
+}
+
+.image {
+  width: 100%;
+  max-width: 450px;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+
+.beforeWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.handleLine {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background-color: #e63946; /* Matches your red brand accent */
+  z-index: 10;
+  transform: translateX(-50%);
+  cursor: ew-resize;
+}
+
+.handleButton {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 36px;
+  height: 36px;
+  background-color: #ffffff;
+  color: #121212;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  cursor: ew-resize;
+}
+
+.badge {
+  position: absolute;
+  bottom: 12px;
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.beforeBadge {
+  left: 12px;
+}
+
+.afterBadge {
+  right: 12px;
+}

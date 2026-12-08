@@ -1,0 +1,101 @@
+.footer {
+  width: 100%;
+  padding: 4rem 2rem 1rem 2rem;
+  background: #0f172a; /* Deep Slate Navy */
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #f8fafc;
+  margin-top: auto;
+}
+
+.footerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.footerSection {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footerSection h3 {
+  color: #e63946; /* Brand Red */
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+.footerSection p {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.fbLink {
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 16px;
+  background: #1877F2; /* Facebook Blue */
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.fbLink:hover {
+  background: #166fe5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(24, 119, 242, 0.3);
+}
+
+.bottomBar {
+  max-width: 1200px;
+  margin: 3rem auto 0 auto;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  text-align: center;
+}
+
+.bottomBar p {
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.emailLink {
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 16px;
+  background: #e63946; /* your brand red, matches h3 headings */
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.emailLink:hover {
+  background: #ff4d5a; /* same hover red you already use on .submit */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(230, 57, 70, 0.3);
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+  .footer {
+    padding: 3rem 1.5rem 1rem 1.5rem;
+    text-align: center;
+  }
+  
+  .footerContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  
+
+}

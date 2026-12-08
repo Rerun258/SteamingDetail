@@ -1,0 +1,35 @@
+"use client";
+
+import { Authenticator } from "@aws-amplify/ui-react";
+import { signUp, updateUserAttributes } from "aws-amplify/auth";
+import "@aws-amplify/ui-react/styles.css";
+
+export default function LoginPage() {
+  return (
+    
+    <Authenticator
+      services={{
+        async handleSignUp(formData) {
+          const { username, password } = formData;
+
+          // 1. Create the user
+          const result = await signUp({
+            username,   // this is the email
+            password,
+          });
+            console.log("LOGIN PAGE RENDERED");
+          // 2. Assign default role
+          await updateUserAttributes({
+            userAttributes: {
+              "custom:role": "customer",
+            },
+          });
+
+          return result;
+        },
+        
+      }}
+      
+    />
+  );
+}

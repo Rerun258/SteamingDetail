@@ -1,0 +1,36 @@
+export default function DetailerDashboard() {
+  return (
+    <div style={{ padding: "2rem" }}>
+      <h1>Detailer Dashboard</h1>
+      <p>Welcome, Detailer!</p>
+
+      <section style={{ marginTop: "2rem" }}>
+        <h2>Today's Appointments</h2>
+        <div style={{ padding: "1rem", background: "#f3f3f3", borderRadius: "8px" }}>
+          <p>No appointments scheduled for today.</p>
+        </div>
+      </section>
+
+      <section style={{ marginTop: "2rem" }}>
+        <h2>Pending Jobs</h2>
+        <div style={{ padding: "1rem", background: "#f3f3f3", borderRadius: "8px" }}>
+          <p>No pending jobs at the moment.</p>
+        </div>
+      </section>
+
+      <section style={{ marginTop: "2rem" }}>
+        <h2>Inventory & Supplies</h2>
+        <div style={{ padding: "1rem", background: "#f3f3f3", borderRadius: "8px" }}>
+          <p>All supplies are fully stocked.</p>
+        </div>
+      </section>
+
+      <section style={{ marginTop: "2rem" }}>
+        <h2>Messages & Notifications</h2>
+        <div style={{ padding: "1rem", background: "#f3f3f3", borderRadius: "8px" }}>
+          <p>No new messages.</p>
+        </div>
+      </section>
+    </div>
+  );
+}

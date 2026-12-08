@@ -1,0 +1,143 @@
+.nav {
+  width: 100%;
+  padding: 0.75rem 0;
+  background: rgba(15, 23, 42, 0.95); 
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.navTop {
+  display: flex;
+  justify-content: space-between; /* Pushes Logo left, navRight group right */
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.navLeft {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.navRight {
+  display: flex;
+  align-items: center;
+  gap: 3rem; /* Space between the links and the Schedule button */
+}
+
+/* ============================
+   DESKTOP LINKS (Now Right Aligned)
+   ============================ */
+.desktopLinks {
+  list-style: none;
+  display: none; /* Mobile first */
+  gap: 2.5rem; /* Space between each nav item */
+  margin: 0;
+  padding: 0;
+}
+
+.desktopLinks li {
+  position: relative;
+}
+
+.desktopLinks li a {
+  text-decoration: none;
+  color: #f8fafc;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  transition: color 0.3s ease;
+}
+
+.desktopLinks li a:hover {
+  color: #e63946;
+}
+
+/* --- ACTIVE STATE --- */
+.active a {
+  color: #e63946 !important;
+}
+
+.active::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #e63946;
+  border-radius: 2px;
+}
+
+/* ============================
+   ACTIONS (BUTTON + HAMBURGER)
+   ============================ */
+.navActions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.bookBtn {
+  background: #e63946;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.bookBtn:hover {
+  background: #c92a35;
+  transform: translateY(-2px);
+}
+
+.hamburger {
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+/* ============================
+   RESPONSIVE
+   ============================ */
+@media (min-width: 769px) {
+  .desktopLinks {
+    display: flex;
+  }
+  .hamburger {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .navTop {
+    padding: 0 1rem;
+  }
+  .active::after {
+    display: none;
+  }
+}

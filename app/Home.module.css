@@ -1,0 +1,234 @@
+/* ============================
+   HERO SECTION
+   ============================ */
+/* ============================
+   HERO SECTION (SLEEK CONTAINED)
+   ============================ */
+.hero {
+  position: relative;
+  width: 90%;
+  max-width: 1100px; /* Matches .why and .featured width */
+  height: 460px;     /* Shorter, widescreen proportion — easier on the eyes */
+  margin: 2rem auto 0;
+  border-radius: 12px;
+  border: 1px solid #333; /* Matches your cards below instead of the 2rem frame */
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background-color: #121212;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+}
+
+.heroImg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  z-index: 1;
+  /* Keeps steam crisp without washing it out like opacity does */
+  filter: brightness(0.75) contrast(1.12);
+}
+
+/* Subtle dark gradient on the left so text is effortless to read */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to right,
+    rgba(18, 18, 18, 0.9) 0%,
+    rgba(18, 18, 18, 0.45) 60%,
+    rgba(18, 18, 18, 0.1) 100%
+  );
+  pointer-events: none;
+}
+
+/* HERO OVERLAY — INTEGRATED LEFT ALIGNED */
+.heroOverlay {
+  position: relative;
+  z-index: 2;
+  text-align: left;
+  color: #ffffff;
+  max-width: 520px;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  /* Removed the heavy inner box so the photo breathes */
+  background: transparent;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85);
+}
+
+.heroCta {
+  display: inline-block;
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #e63946, #b11d29); /* Metallic Red */
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(230, 57, 70, 0.3);
+  transition: all 0.3s ease;
+  align-self: flex-start;
+  width: auto;
+  max-width: fit-content;
+}
+
+.heroCta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(230, 57, 70, 0.4);
+  filter: brightness(1.1);
+}
+
+/* ============================
+   PAGE LAYOUT & SECTIONS
+   ============================ */
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4rem;
+  padding: 4rem 2rem;
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* ============================
+   WHY CHOOSE US (SIDE BY SIDE)
+   ============================ */
+.why {
+  max-width: 1100px;
+  width: 100%;
+}
+
+.why h2 {
+  margin-bottom: 2rem;
+  font-size: 2.2rem;
+}
+
+.whyGrid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.whyCard {
+  background: #1e1e1e;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #333;
+  width: 300px;
+  text-align: left;
+  color: #ffffff;
+  transition: border-color 0.3s ease;
+}
+
+.whyCard h3 {
+  margin-bottom: 0.8rem;
+  color: #e63946; /* Red accents for titles */
+}
+
+/* ============================
+   FEATURED SERVICES (SIDE BY SIDE)
+   ============================ */
+.featured {
+  max-width: 1100px;
+  width: 100%;
+}
+
+.featured h2 {
+  margin-bottom: 2rem;
+  font-size: 2.2rem;
+}
+
+.featuredGrid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.featuredCard {
+  background: #1e1e1e;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #333;
+  width: 300px;
+  text-align: left;
+  text-decoration: none;
+  color: #ffffff !important;
+  transition: all 0.3s ease;
+}
+
+.featuredCard:hover {
+  transform: translateY(-8px);
+  border-color: #0077cc;
+  box-shadow: 0 10px 30px rgba(0, 119, 204, 0.2);
+}
+
+.featuredCard h3 {
+  margin-bottom: 0.5rem;
+}
+
+/* ============================
+   GALLERY
+   ============================ */
+.gallery {
+  max-width: 1000px;
+  width: 100%;
+}
+
+.galleryRow {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.galleryImg {
+  width: 320px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid #333;
+  transition: all 0.3s ease;
+}
+
+.galleryImg:hover {
+  border-color: #e63946;
+  transform: scale(1.02);
+}
+
+/* ============================
+   SERVICE AREA & TERMS
+   ============================ */
+.serviceArea {
+  max-width: 700px;
+  color: #888;
+  font-style: italic;
+}
+
+.terms {
+  font-size: 0.9rem;
+  max-width: 700px;
+  line-height: 1.4;
+  color: #666; /* Subtle for legal/disclaimer text */
+  text-align: center;
+  margin: 0 auto;
+}
+
+.ctaSection {
+  margin-bottom: 4rem;
+  
+}

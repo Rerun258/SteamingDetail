@@ -1,0 +1,316 @@
+.page {
+  padding: 4rem 2rem;
+  max-width: 1300px; /* Slightly wider to fit 3 cards comfortably */
+  margin: 0 auto;
+  color: #f8fafc;
+}
+
+.mainTitle {
+  text-align: center;
+  font-size: 2.8rem;
+  margin-bottom: 3.5rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 900;
+  color: #fff;
+}
+
+/* ============================
+   PACKAGE GRID (3 CARDS)
+   ============================ */
+.packageGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-bottom: 5rem;
+  align-items: stretch;
+}
+
+.packageCard {
+  background: #1e293b;
+  padding: 2.5rem;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.packageCard:hover {
+  transform: translateY(-10px);
+  border-color: #e63946;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Featured (Level 2) Styling */
+.featured {
+  background: #0f172a;
+  border: 2px solid #e63946;
+  box-shadow: 0 10px 30px rgba(230, 57, 70, 0.15);
+  transform: scale(1.02);
+}
+
+/* Disaster (Level 3) Styling */
+.disasterCard {
+  background: #020617; /* Near Black */
+  padding: 2.5rem;
+  border-radius: 20px;
+  border: 1px solid #475569;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.disasterTitle {
+  color: #fff !important;
+  font-style: italic;
+}
+
+/* ============================
+   CARD CONTENT
+   ============================ */
+.cardHeader h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+
+.price {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #e63946;
+  margin: 0;
+}
+
+.minimum {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.disclaimer, .description {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  color: #94a3b8;
+}
+
+.disclaimer {
+  color: #fb7185;
+  background: rgba(230, 57, 70, 0.1);
+  padding: 10px;
+  border-radius: 8px;
+  font-style: italic;
+}
+
+.featureList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem 0;
+  flex-grow: 1;
+}
+
+.featureList li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 0.95rem;
+  display: flex;
+  align-items: flex-start;
+}
+
+.featureList li::before {
+  content: "✓";
+  color: #e63946;
+  font-weight: bold;
+  margin-right: 12px;
+}
+
+.freebie {
+  color: #10b981 !important; /* Green */
+  font-weight: 800;
+}
+
+/* ============================
+   ADD-ON BOXES (INSIDE CARDS)
+   ============================ */
+.addOnBox {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 1.25rem;
+  border-radius: 12px;
+  margin-top: 1rem;
+}
+
+.addOnBox h3 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 0.75rem;
+  color: #fff;
+}
+
+.addOnBox ul {
+  list-style: none;
+  padding: 0;
+}
+
+.addOnBox li {
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.note {
+  font-size: 0.75rem;
+  color: #64748b;
+  margin-top: 10px;
+}
+
+.disasterWarning {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px dashed #475569;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  color: #94a3b8;
+  text-align: center;
+}
+
+/* ============================
+   SPECIALTY ADD-ONS SECTION
+   ============================ */
+.extraServices {
+  margin-top: 6rem;
+  padding: 4rem 2rem;
+  background: rgba(15, 23, 42, 0.5);
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.sectionTitle {
+  text-align: center;
+  color: #fff;
+  margin-bottom: 3rem;
+  font-size: 2.2rem;
+}
+
+.extraGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.extraItem {
+  background: #1e293b;
+  padding: 2rem;
+  border-radius: 16px;
+  border-left: 4px solid #e63946;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease;
+}
+
+.extraItem:hover {
+  transform: scale(1.03);
+}
+
+.extraItem h3 {
+  font-size: 1.1rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.extraItem p {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin-bottom: 1.5rem;
+}
+
+.extraPrice {
+  font-weight: 900;
+  color: #e63946;
+  font-size: 1.2rem;
+}
+
+/* ============================
+   GLASS & FOOTER CTA
+   ============================ */
+.glassDetails {
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.6), rgba(15, 23, 42, 0.6));
+  padding: 3rem;
+  border-radius: 20px;
+  text-align: center;
+  margin: 5rem 0;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glassDetails h2 {
+  color: #e63946;
+  margin-bottom: 1rem;
+}
+
+.ctaWrapper {
+  text-align: center;
+  padding-bottom: 6rem;
+}
+
+.bookBtn {
+  display: inline-block;
+  background: #e63946;
+  color: white;
+  padding: 1.4rem 3.5rem;
+  border-radius: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(230, 57, 70, 0.4);
+}
+
+.bookBtn:hover {
+  background: #c92a35;
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(230, 57, 70, 0.5);
+}
+
+.priceContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 10px;
+}
+
+.extraPrice small {
+  font-size: 0.8rem;
+  color: #ccc; /* or a slightly dimmer color than your main price */
+  font-weight: normal;
+}
+
+/* ============================
+   RESPONSIVE DESIGN
+   ============================ */
+@media (max-width: 1024px) {
+  .featured {
+    transform: none; /* Reset scale for smaller screens */
+  }
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 2rem 1rem;
+  }
+  .mainTitle {
+    font-size: 2rem;
+  }
+  .packageGrid {
+    grid-template-columns: 1fr;
+  }
+  .extraGrid {
+    grid-template-columns: 1fr;
+  }
+}
